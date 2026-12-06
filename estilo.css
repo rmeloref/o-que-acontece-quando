@@ -1,0 +1,122 @@
+/* Mesma paleta das cenas (src/pixel/paleta.ts) e a mesma fonte (Jersey 10). */
+:root {
+  --noite: #0f0e17;
+  --fundo: #1b1a2e;
+  --fundo2: #26254a;
+  --grade: #222146;
+  --branco: #f4f1ea;
+  --cinza: #c9c2b8;
+  --amarelo: #ffd23f;
+  --ciano: #5ce1e6;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--noite); }
+
+body {
+  margin: 0;
+  color: var(--branco);
+  font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fundo);
+  background-image:
+    linear-gradient(var(--grade) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grade) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 12px 12px;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 20px 32px;
+}
+
+.pixel, h1, h2 {
+  font-family: "Jersey 10", system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1;
+  margin: 16px 0 8px;
+  color: var(--amarelo);
+  text-shadow: 3px 3px 0 var(--noite);
+}
+
+h2 {
+  font-size: 34px;
+  line-height: 1.1;
+  margin: 40px 0 8px;
+  color: var(--amarelo);
+}
+
+h3 { font-size: 19px; margin: 24px 0 4px; }
+
+p, li { color: var(--branco); }
+
+.sub { color: var(--cinza); font-size: 20px; margin-top: 0; }
+
+.topo { text-align: center; }
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  image-rendering: pixelated;
+  border: 4px solid var(--noite);
+  border-radius: 50%;
+}
+
+a { color: var(--ciano); }
+a:hover { color: var(--amarelo); }
+
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 0;
+  margin: 24px 0 8px;
+  list-style: none;
+}
+
+.redes a {
+  display: inline-block;
+  padding: 6px 16px 4px;
+  font-family: "Jersey 10", system-ui, sans-serif;
+  font-size: 26px;
+  color: var(--noite);
+  background: var(--amarelo);
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--noite);
+}
+
+.redes a:hover { background: var(--branco); color: var(--noite); }
+
+.caixa {
+  background: var(--fundo2);
+  border: 3px solid var(--noite);
+  box-shadow: 6px 6px 0 var(--noite);
+  padding: 4px 24px 12px;
+  margin-top: 40px;
+}
+
+.caixa h2 { margin-top: 20px; }
+
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 20px 48px;
+  color: var(--cinza);
+  font-size: 15px;
+  text-align: center;
+}
+
+footer a { color: var(--cinza); }
+
+.data { color: var(--cinza); font-size: 15px; }
+
+hr { border: 0; border-top: 2px dashed var(--grade); margin: 40px 0; }
